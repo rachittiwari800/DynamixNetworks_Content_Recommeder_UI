@@ -1,0 +1,6 @@
+/* App styles */
+@layer components {
+  .container {
+    @apply w-full max-w-7xl mx-auto;
+  }
+}
